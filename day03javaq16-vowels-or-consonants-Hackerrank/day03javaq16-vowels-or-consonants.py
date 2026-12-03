@@ -1,11 +1,10 @@
 n=input()
 if(n.isalpha()):
-        print(f"The Character {n} is Vowel")
-else:
     if (n.upper() in 'AEIOU'):
+        print(f"The Character {n} is Vowel")
     else:
-    
         print(f"The Character {n} is Consonant")
+else:
     print(f"Invalid Input")
 
 # Synced seamlessly with LeetHub Pro
