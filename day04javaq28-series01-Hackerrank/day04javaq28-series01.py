@@ -1,0 +1,11 @@
+n = int(input())
+tot = 0
+s = []
+for i in range(1, n + 1):
+  tot += i
+  s.append(str(tot))
+print(f"Number series from 1 to {n} is " + " ".join(s))
+
+# Synced seamlessly with LeetHub Pro
+# Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
+# Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
