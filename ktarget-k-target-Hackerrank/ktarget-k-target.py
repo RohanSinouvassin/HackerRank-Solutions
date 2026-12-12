@@ -1,10 +1,8 @@
 p = input().split()
 n = int(p[0])
 k = int(p[1])
-
 arr = []
 i = 2
-
 while len(arr) < n:
     while i < len(p) and len(arr) < n:
         arr.append(int(p[i]))
@@ -12,12 +10,10 @@ while len(arr) < n:
     if len(arr) < n:
         p = input().split()
         i = 0
-
 c = 0
 for x in arr:
     if x == k:
         c += 1
-
 if c == 0:
     print(-1)
 else:
